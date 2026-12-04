@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <meta name="theme-color" content="#f5f7ff" />
+    <meta name="description" content="Portfolio kỹ thuật của Phạm Hoàng Hải, sinh viên Vật lý kỹ thuật tại HCMUS theo hướng thiết kế máy, tự động hóa và tích hợp robot." />
+    <title>Phạm Hoàng Hải | Portfolio kỹ thuật</title>
+    <script>
+      try {
+        const theme = localStorage.getItem('hai-portfolio-theme');
+        document.documentElement.dataset.theme =
+          theme === 'dark' || theme === 'light'
+            ? theme
+            : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
